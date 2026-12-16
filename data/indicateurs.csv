@@ -1,0 +1,10 @@
+id,theme,indicateur,mots_cles,valeur,unite,periode,statut,source,url
+chomage_taux_2026T3,emploi,Taux de chômage au sens du BIT (France),chômage|chomage|sans emploi|demandeurs,8.2,%,2026-T3,définitif,"Insee, Informations Rapides n° 270 (10/11/2026)",https://www.insee.fr/fr/statistiques/9118603
+chomage_taux_2026T2,emploi,Taux de chômage au sens du BIT (France),chômage|chomage|sans emploi|demandeurs,8.3,%,2026-T2,définitif,"Insee, Informations Rapides n° 192 (07/08/2026)",https://www.insee.fr/fr/statistiques/9032359
+chomeurs_nombre_2026T3,emploi,Nombre de chômeurs au sens du BIT (France),chômeurs|chomeurs,2.6,millions,2026-T3,définitif,"Insee, Informations Rapides n° 270 (10/11/2026)",https://www.insee.fr/fr/statistiques/9118603
+inflation_2026_11,prix,Prix à la consommation (IPC) sur un an,inflation|prix|pouvoir d'achat|vie chère,2.9,%,2026-11,provisoire,"Insee, Informations Rapides n° 295 (27/11/2026)",https://insee.fr/fr/statistiques/9161375
+inflation_2026_10,prix,Prix à la consommation (IPC) sur un an,inflation|prix|pouvoir d'achat|vie chère,3.4,%,2026-10,définitif,"Insee, Informations Rapides n° 295 (27/11/2026)",https://insee.fr/fr/statistiques/9161375
+dette_pib_2026T2,dette,Dette publique au sens de Maastricht en % du PIB,dette,119.0,% du PIB,2026-T2,définitif,"Insee, Informations Rapides n° 239 (29/09/2026)",https://www.insee.fr/fr/statistiques/9053525
+dette_montant_2026T2,dette,Dette publique au sens de Maastricht en montant,dette,3595.5,Md€,2026-T2,définitif,"Insee, Informations Rapides n° 239 (29/09/2026)",https://www.insee.fr/fr/statistiques/9053525
+dette_variation_2026T2,dette,Variation trimestrielle de la dette publique,dette,59.6,Md€ sur le trimestre,2026-T2,définitif,"Insee, Informations Rapides n° 239 (29/09/2026)",https://www.insee.fr/fr/statistiques/9053525
+dette_pib_2026T1,dette,Dette publique au sens de Maastricht en % du PIB,dette,117.5,% du PIB,2026-T1,définitif,"Insee, Informations Rapides n° 158",https://insee.fr/fr/statistiques/9010340
